@@ -1,2 +1,2 @@
 # Delta
-This is a demo for Repository
+This is a demo Repository for Git & Github.
